@@ -29,7 +29,7 @@ const HeroBackground = () => {
                     select-none
                 "
             >
-                RAWFITNESS
+                HULK FITNESS
             </h1>
         </>
     );

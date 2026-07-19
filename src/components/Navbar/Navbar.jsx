@@ -58,11 +58,12 @@ const Navbar = () => {
                         mx-auto
                         flex
                         h-[74px]
-                        max-w-7xl
+                        lg:h-[88px]
+                        max-w-[1400px]
                         items-center
                         justify-between
-                        gap-8
-                        px-6
+                        gap-4
+                        px-4
                         xl:px-8
                     "
                 >
@@ -80,8 +81,9 @@ const Navbar = () => {
                             flex-1
                             items-center
                             justify-center
-                            gap-8
-                            xl:gap-10
+                            gap-4
+                            xl:gap-6
+                            2xl:gap-8
                             lg:flex
                         "
                     >

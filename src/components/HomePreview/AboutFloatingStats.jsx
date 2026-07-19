@@ -90,7 +90,7 @@ const AboutFloatingStats = () => {
                 </div>
 
                 <p className="mt-2 text-white">
-                    4.9 Rating
+                    4.5 Rating
                 </p>
             </motion.div>
         </>

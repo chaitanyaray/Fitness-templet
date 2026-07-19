@@ -67,7 +67,7 @@ const GalleryInstagram = () => {
                     </h2>
 
                     <p className="mt-6 text-lg leading-8 text-slate-400">
-                        Every day at RAWFITNESS is filled with dedication,
+                        Every day at Hulk Fitness Studio is filled with dedication,
                         energy, and transformation. Here's a glimpse of our
                         amazing fitness community.
                     </p>

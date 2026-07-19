@@ -20,7 +20,7 @@ const TrainersHero = () => {
 
             <img
                 src={TrainersHeroImage}
-                alt="RAWFITNESS Trainers"
+                alt="Hulk Fitness Studio Trainers"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 

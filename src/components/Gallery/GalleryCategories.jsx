@@ -95,7 +95,7 @@ const GalleryCategories = () => {
                     </h2>
 
                     <p className="mt-6 text-lg leading-8 text-slate-400">
-                        Every area of RAWFITNESS is thoughtfully designed to
+                        Every area of Hulk Fitness Studio is thoughtfully designed to
                         provide the best possible training experience,
                         regardless of your fitness goals.
                     </p>

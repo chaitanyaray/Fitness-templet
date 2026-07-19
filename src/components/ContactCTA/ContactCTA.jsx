@@ -14,7 +14,7 @@ const ContactCTA = () => {
 
             <img
                 src={CtaBg}
-                alt="RAWFITNESS"
+                alt="Hulk Fitness Studio"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 
@@ -48,7 +48,7 @@ const ContactCTA = () => {
                 >
 
                     <span className="inline-flex rounded-full border border-red-500/30 bg-red-500/10 px-5 py-2 text-sm font-semibold uppercase tracking-[4px] text-red-500">
-                        Join RAWFITNESS
+                        Join Hulk Fitness Studio
                     </span>
 
                     <h2 className="mt-8 text-4xl font-black text-white md:text-6xl">

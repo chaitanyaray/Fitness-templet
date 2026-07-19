@@ -111,7 +111,7 @@ const MobileMenu = ({ isOpen, closeMenu }) => {
                             />
 
                             <p className="mt-6 text-center text-xs text-slate-500">
-                                © RAWFITNESS
+                                © Hulk Fitness Studio
                             </p>
                         </div>
                     </motion.aside>

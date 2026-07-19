@@ -20,7 +20,7 @@ const GalleryHero = () => {
 
             <img
                 src={GalleryHeroImage}
-                alt="RAWFITNESS Gallery"
+                alt="Hulk Fitness Studio Gallery"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 
@@ -69,7 +69,7 @@ const GalleryHero = () => {
                     <h1 className="mt-8 text-5xl font-black leading-tight text-white md:text-6xl xl:text-7xl">
                         Experience The
                         <span className="block text-red-600">
-                            RAWFITNESS Atmosphere
+                            Hulk Fitness Studio Atmosphere
                         </span>
                     </h1>
 

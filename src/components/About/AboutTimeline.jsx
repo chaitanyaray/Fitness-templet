@@ -11,7 +11,7 @@ import {
 const timeline = [
     {
         year: "2020",
-        title: "RAWFITNESS Founded",
+        title: "Hulk Fitness Studio Founded",
         description:
             "Started with a vision to build a premium fitness community for everyone.",
         icon: FaFlag,

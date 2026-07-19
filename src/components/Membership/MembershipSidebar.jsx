@@ -45,7 +45,7 @@ const MembershipSidebar = () => {
                 <h3 className="text-2xl font-black text-white">
                     Why Join
                     <span className="block text-red-600">
-                        RAWFITNESS?
+                        Hulk Fitness Studio?
                     </span>
                 </h3>
 
@@ -129,7 +129,7 @@ const MembershipSidebar = () => {
                             </p>
 
                             <p className="text-sm text-slate-400">
-                                +91 98765 43210
+                                +91 90327 06659
                             </p>
 
                         </div>

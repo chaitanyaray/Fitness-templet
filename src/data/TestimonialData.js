@@ -5,7 +5,7 @@ const testimonialData = [
         role: "Software Engineer",
         rating: 5,
         review:
-            "RAWFITNESS completely transformed my lifestyle. The trainers are knowledgeable, the equipment is excellent, and the atmosphere keeps me motivated every day.",
+            "Hulk Fitness Studio completely transformed my lifestyle. The trainers are knowledgeable, the equipment is excellent, and the atmosphere keeps me motivated every day.",
     },
     {
         id: 2,
@@ -21,7 +21,7 @@ const testimonialData = [
         role: "Entrepreneur",
         rating: 5,
         review:
-            "I've trained at several gyms, but RAWFITNESS stands out because of its professional trainers, clean facilities, and supportive community.",
+            "I've trained at several gyms, but Hulk Fitness Studio stands out because of its professional trainers, clean facilities, and supportive community.",
     },
 ];
 

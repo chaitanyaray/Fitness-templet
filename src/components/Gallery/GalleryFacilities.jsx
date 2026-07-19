@@ -98,7 +98,7 @@ const GalleryFacilities = () => {
 
                             <img
                                 src={FacilityImage}
-                                alt="RAWFITNESS Premium Facilities"
+                                alt="Hulk Fitness Studio Premium Facilities"
                                 className="
                 h-[620px]
                 w-full
@@ -218,7 +218,7 @@ const GalleryFacilities = () => {
             text-slate-400
         "
                         >
-                            RAWFITNESS combines world-class equipment, modern
+                            Hulk Fitness Studio combines world-class equipment, modern
                             interiors, expert coaching and a motivating atmosphere
                             to create an exceptional fitness experience for every
                             member.

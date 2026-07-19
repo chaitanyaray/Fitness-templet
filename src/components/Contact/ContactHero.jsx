@@ -16,7 +16,7 @@ const ContactHero = () => {
 
             <img
                 src={ContactBg}
-                alt="Contact RAWFITNESS"
+                alt="Contact Hulk Fitness Studio"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 
@@ -63,7 +63,7 @@ const ContactHero = () => {
                             text-red-500
                         "
                     >
-                        Contact RAWFITNESS
+                        Contact Hulk Fitness Studio
                     </span>
 
                     {/* Heading */}

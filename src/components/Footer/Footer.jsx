@@ -7,6 +7,7 @@ import {
 
 import FooterLinks from "./FooterLinks";
 import SocialIcons from "./SocialIcons";
+import logoImg from "../../assets/images/logo.svg";
 
 const Footer = () => {
 
@@ -56,19 +57,13 @@ const Footer = () => {
 
                     <div>
 
-                        <Link to="/" className="inline-block">
+                        <Link to="/" className="inline-block py-1">
 
-                            <h2 className="text-4xl font-black tracking-tight">
-
-                                <span className="text-white">
-                                    RAW
-                                </span>
-
-                                <span className="text-red-600">
-                                    FITNESS
-                                </span>
-
-                            </h2>
+                            <img
+                                src={logoImg}
+                                alt="Hulk Fitness Studio"
+                                className="h-24 lg:h-32 w-auto object-contain transition-transform duration-300 hover:scale-105 premium-logo-filter"
+                            />
 
                         </Link>
 
@@ -112,7 +107,7 @@ const Footer = () => {
                         <div className="space-y-6">
 
                             <a
-                                href="https://maps.google.com/?q=Hyderabad,Telangana,India"
+                                href="https://maps.google.com/?q=Classic+Homes+Don+Bosco+School+Road+Erragadda+Hyderabad"
                                 target="_blank"
                                 rel="noreferrer"
                                 className="group flex items-start gap-4 text-slate-400 transition hover:text-white"
@@ -122,35 +117,36 @@ const Footer = () => {
 
                                 <span>
 
-                                    Hyderabad,
+                                    Classic Homes, Don Bosco School Road,
                                     <br />
 
-                                    Telangana,
-                                    India
+                                    Erragadda, Hyderabad,
+                                    <br />
+                                    Telangana 500114
 
                                 </span>
 
                             </a>
 
                             <a
-                                href="tel:+919876543210"
+                                href="tel:+919032706659"
                                 className="group flex items-center gap-4 text-slate-400 transition hover:text-white"
                             >
 
                                 <FaPhoneAlt className="text-red-500" />
 
-                                +91 98765 43210
+                                +91 90327 06659
 
                             </a>
 
                             <a
-                                href="mailto:info@rawfitness.com"
+                                href="mailto:info@hulkfitnessstudio.com"
                                 className="group flex items-center gap-4 text-slate-400 transition hover:text-white"
                             >
 
                                 <FaEnvelope className="text-red-500" />
 
-                                info@rawfitness.com
+                                info@hulkfitnessstudio.com
 
                             </a>
 
@@ -177,7 +173,7 @@ const Footer = () => {
                             className="ml-2 font-semibold text-white transition hover:text-red-500"
                         >
 
-                            RAWFITNESS
+                            Hulk Fitness Studio
 
                         </Link>
 

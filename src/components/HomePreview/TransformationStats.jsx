@@ -31,7 +31,7 @@ const stats = [
     {
         id: 4,
         icon: FaStar,
-        number: 4.9,
+        number: 4.5,
         suffix: "/5",
         title: "Member Rating",
     },
@@ -82,7 +82,7 @@ const TransformationStats = () => {
                     </h2>
 
                     <p className="mt-5 text-base leading-8 text-slate-400">
-                        Thousands of members have trusted RAWFITNESS
+                        Thousands of members have trusted Hulk Fitness Studio
                         to transform their lives through expert coaching,
                         premium facilities and a supportive community.
                     </p>

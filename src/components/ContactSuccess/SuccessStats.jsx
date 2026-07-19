@@ -30,7 +30,7 @@ const contactSteps = [
     {
         id: 4,
         title: "Start Your Journey",
-        description: "Begin your fitness transformation with RAWFITNESS.",
+        description: "Begin your fitness transformation with Hulk Fitness Studio.",
         icon: FaDumbbell,
     },
 ];

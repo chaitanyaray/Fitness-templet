@@ -38,7 +38,7 @@ const AboutContent = () => {
                     text-red-500
                 "
             >
-                About RAWFITNESS
+                About Hulk Fitness Studio
             </span>
 
             <h2
@@ -61,7 +61,7 @@ const AboutContent = () => {
             </h2>
 
             <p className="mt-8 max-w-3xl text-lg leading-8 text-slate-300">
-                At <span className="font-bold text-white">RAWFITNESS</span>,
+                At <span className="font-bold text-white">Hulk Fitness Studio</span>,
                 we believe fitness is much more than lifting weights.
                 It's about becoming stronger, healthier, and more confident
                 every single day.

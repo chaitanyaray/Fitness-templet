@@ -66,7 +66,7 @@ const AboutStory = () => {
 
                             <img
                                 src={AboutGymImage}
-                                alt="RAWFITNESS Gym"
+                                alt="Hulk Fitness Studio Gym"
                                 className="
                                     h-[620px]
                                     w-full
@@ -148,7 +148,7 @@ const AboutStory = () => {
                         </h2>
 
                         <p className="mt-8 text-lg leading-8 text-slate-300">
-                            RAWFITNESS began with one mission—to create more
+                            Hulk Fitness Studio began with one mission—to create more
                             than just another gym. We wanted to build a place
                             where everyone could become stronger, healthier,
                             and more confident regardless of their fitness level.

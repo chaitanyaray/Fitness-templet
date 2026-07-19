@@ -47,7 +47,7 @@ const AboutImageCard = () => {
             >
                 <img
                     src={AboutImage}
-                    alt="RAWFITNESS Gym"
+                    alt="Hulk Fitness Studio Gym"
                     className="
                         h-[720px]
                         w-[560px]

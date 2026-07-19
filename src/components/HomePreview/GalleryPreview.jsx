@@ -63,7 +63,7 @@ const GalleryPreview = () => {
                     </h2>
 
                     <p className="mt-6 text-lg leading-8 text-slate-400">
-                        Take a quick look inside RAWFITNESS and experience our
+                        Take a quick look inside Hulk Fitness Studio and experience our
                         premium facilities, modern equipment, and energetic
                         training environment.
                     </p>

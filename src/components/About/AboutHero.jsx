@@ -23,7 +23,7 @@ const AboutHero = () => {
 
             <img
                 src={AboutHeroImage}
-                alt="About RAWFITNESS"
+                alt="About Hulk Fitness Studio"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 
@@ -60,7 +60,7 @@ const AboutHero = () => {
                             text-red-500
                         "
                     >
-                        About RAWFITNESS
+                        About Hulk Fitness Studio
                     </span>
 
                     <h1 className="mt-6 text-5xl font-black leading-[0.95] text-white md:text-6xl xl:text-[72px]">
@@ -76,7 +76,7 @@ const AboutHero = () => {
                     </h1>
 
                     <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-                        At RAWFITNESS, we don't simply help people exercise.
+                        At Hulk Fitness Studio, we don't simply help people exercise.
                         We help them build confidence, discipline, and a healthier
                         lifestyle through expert coaching, premium facilities,
                         and a supportive community.

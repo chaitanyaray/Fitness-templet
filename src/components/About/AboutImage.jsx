@@ -33,7 +33,7 @@ const AboutImageSection = () => {
 
                 <img
                     src={AboutImage}
-                    alt="RAWFITNESS Gym"
+                    alt="Hulk Fitness Studio Gym"
                     className="
                         h-[520px]
                         w-full
@@ -115,7 +115,7 @@ const AboutImageSection = () => {
                     <div>
 
                         <h4 className="text-xl font-bold text-white">
-                            4.9 / 5
+                            4.5 / 5
                         </h4>
 
                         <p className="text-sm text-slate-400">

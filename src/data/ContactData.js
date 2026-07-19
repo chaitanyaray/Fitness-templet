@@ -14,17 +14,17 @@ import ContactCoach from "../assets/images/contact-coach.webp";
 const contactData = {
     heroImage: ContactCoach,
 
-    gymName: "RAWFITNESS",
+    gymName: "Hulk Fitness Studio",
 
-    address: "Madhapur, Hyderabad, Telangana, India",
+    address: "Classic Homes, and, Don Bosco School Road, behind Janapriya Metropolis, Sultan Nagar, Gouthampuri Colony, Erragadda, Hyderabad, Telangana 500114",
 
-    phone: "+91 98765 43210",
+    phone: "+91 90327 06659",
 
-    whatsapp: "+91 98765 43210",
+    whatsapp: "+91 90327 06659",
 
-    email: "info@rawfitness.com",
+    email: "info@hulkfitnessstudio.com",
 
-    website: "www.rawfitness.com",
+    website: "www.hulkfitnessstudio.com",
 
     workingHours: [
         {
@@ -68,17 +68,17 @@ const contactData = {
         {
             icon: FaMapMarkerAlt,
             title: "Gym Address",
-            value: "Madhapur, Hyderabad, Telangana",
+            value: "Classic Homes, Don Bosco School Road, Erragadda, Hyderabad, 500114",
         },
         {
             icon: FaPhoneAlt,
             title: "Call Us",
-            value: "+91 98765 43210",
+            value: "+91 90327 06659",
         },
         {
             icon: FaEnvelope,
             title: "Email",
-            value: "info@rawfitness.com",
+            value: "info@hulkfitnessstudio.com",
         },
         {
             icon: FaClock,
@@ -88,7 +88,7 @@ const contactData = {
     ],
 
     mapEmbed:
-        "https://www.google.com/maps?q=Madhapur,Hyderabad&output=embed",
+        "https://www.google.com/maps?q=Classic+Homes+Don+Bosco+School+Road+Erragadda+Hyderabad&output=embed",
 };
 
 export default contactData;

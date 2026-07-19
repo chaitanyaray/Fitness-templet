@@ -13,7 +13,7 @@ const achievements = [
         number: "5000+",
         title: "Active Members",
         description:
-            "Thousands of members trust RAWFITNESS every year to achieve their health and fitness goals.",
+            "Thousands of members trust Hulk Fitness Studio every year to achieve their health and fitness goals.",
     },
     {
         id: 2,
@@ -37,7 +37,7 @@ const achievements = [
         number: "98%",
         title: "Client Satisfaction",
         description:
-            "Our members consistently recommend RAWFITNESS because of our results-driven approach.",
+            "Our members consistently recommend Hulk Fitness Studio because of our results-driven approach.",
     },
 ];
 

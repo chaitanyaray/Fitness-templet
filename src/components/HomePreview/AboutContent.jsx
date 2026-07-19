@@ -37,7 +37,7 @@ const AboutContent = () => {
                         text-red-400
                     "
                 >
-                    About RAWFITNESS
+                    About Hulk Fitness Studio
                 </span>
             </div>
 
@@ -78,7 +78,7 @@ const AboutContent = () => {
                     text-slate-300
                 "
             >
-                RAWFITNESS is more than just a gym.
+                Hulk Fitness Studio is more than just a gym.
                 We help people transform their bodies,
                 improve their health, and build confidence
                 through world-class coaching, premium equipment,

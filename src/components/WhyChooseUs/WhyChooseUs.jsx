@@ -37,7 +37,7 @@ const WhyChooseUs = () => {
                     <h2 className="mt-6 text-4xl font-black text-white md:text-5xl xl:text-6xl">
                         Why Members
                         <span className="block text-red-600">
-                            Trust RAWFITNESS
+                            Trust Hulk Fitness Studio
                         </span>
                     </h2>
 
@@ -83,7 +83,7 @@ const WhyChooseUs = () => {
 
                             <img
                                 src={WhyImage}
-                                alt="Why Choose RAWFITNESS"
+                                alt="Why Choose Hulk Fitness Studio"
                                 className="h-[760px] w-full object-cover transition duration-700 hover:scale-105"
                             />
 

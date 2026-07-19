@@ -29,7 +29,7 @@ const successStories = [
         goal: "Strength Gain",
         duration: "8 Months",
         review:
-            "RAWFITNESS completely transformed my confidence. Every workout feels challenging and rewarding.",
+            "Hulk Fitness Studio completely transformed my confidence. Every workout feels challenging and rewarding.",
         rating: 5,
     },
 ];

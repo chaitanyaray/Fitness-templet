@@ -23,7 +23,7 @@ const Success = () => {
                         title="Registration Completed"
                         highlight="Successfully"
                         description="
-                        Thank you for choosing RAWFITNESS.
+                        Thank you for choosing Hulk Fitness Studio.
                         Your membership registration has been received successfully.
                         Our membership team will verify your details and contact you within the next 24 hours to complete your onboarding.
                         "

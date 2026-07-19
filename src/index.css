@@ -33,3 +33,13 @@ img {
 #root {
   min-height: 100vh;
 }
+
+.premium-logo-filter {
+  filter: saturate(1.2) brightness(1.05) contrast(1.1) drop-shadow(0 0 10px rgba(16, 185, 129, 0.35));
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-logo-filter:hover {
+  filter: saturate(1.45) brightness(1.1) contrast(1.15) drop-shadow(0 0 16px rgba(16, 185, 129, 0.6));
+  transform: scale(1.05);
+}

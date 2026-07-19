@@ -23,7 +23,7 @@ const PricingHero = () => {
 
             <img
                 src={PricingHeroImage}
-                alt="RAWFITNESS Pricing"
+                alt="Hulk Fitness Studio Pricing"
                 className="absolute inset-0 h-full w-full object-cover"
             />
 

@@ -206,7 +206,7 @@ const TrainerCertification = () => {
                     </h3>
 
                     <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-400">
-                        Every trainer at RAWFITNESS is committed to continuous
+                        Every trainer at Hulk Fitness Studio is committed to continuous
                         learning, ensuring you receive modern, science-backed
                         fitness coaching in a safe and motivating environment.
                     </p>

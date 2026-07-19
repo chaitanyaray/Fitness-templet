@@ -45,7 +45,7 @@ const Testimonials = () => {
 
                     <p className="mt-6 text-lg leading-8 text-slate-400">
                         Thousands of members have transformed their fitness journey with
-                        RAWFITNESS. Here's what some of them have to say.
+                        Hulk Fitness Studio. Here's what some of them have to say.
                     </p>
 
                 </motion.div>
@@ -61,7 +61,7 @@ const Testimonials = () => {
                         <FaStar className="mx-auto mb-4 text-4xl text-yellow-400" />
 
                         <h3 className="text-4xl font-black text-white">
-                            4.9
+                            4.5
                         </h3>
 
                         <p className="mt-2 text-slate-400">

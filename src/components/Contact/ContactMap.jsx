@@ -67,7 +67,7 @@ const ContactMap = () => {
                             text-slate-400
                         "
                     >
-                        Visit RAWFITNESS and experience our premium gym,
+                        Visit Hulk Fitness Studio and experience our premium gym,
                         professional trainers and world-class fitness
                         equipment.
                     </p>
@@ -90,7 +90,7 @@ const ContactMap = () => {
                 >
 
                     <iframe
-                        title="RAWFITNESS Location"
+                        title="Hulk Fitness Studio Location"
                         src={contactData.mapEmbed}
                         loading="lazy"
                         allowFullScreen

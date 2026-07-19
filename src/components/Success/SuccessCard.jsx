@@ -46,7 +46,7 @@ const SuccessCard = () => {
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
                 Thank you for choosing
                 <span className="font-semibold text-white">
-                    {" "}RAWFITNESS{" "}
+                    {" "}Hulk Fitness Studio{" "}
                 </span>
                 🎉
 

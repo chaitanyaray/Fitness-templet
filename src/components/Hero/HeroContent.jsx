@@ -56,7 +56,7 @@ const HeroContent = () => {
             </h1>
 
             <p className="mt-6 max-w-2xl text-[17px] leading-8 text-slate-300">
-                RAWFITNESS blends elite coaching, world-class equipment, and a driven community to help you build strength, endurance, and confidence faster than ever.
+                HULK FITNESS STUDIO blends elite coaching, world-class equipment, and a driven community to help you build strength, endurance, and confidence faster than ever.
             </p>
 
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">

@@ -51,7 +51,7 @@ const MembershipBenefits = () => {
                         Why Become A
 
                         <span className="block text-red-600">
-                            RAWFITNESS Member?
+                            Hulk Fitness Studio Member?
                         </span>
 
                     </h2>

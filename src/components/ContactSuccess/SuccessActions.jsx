@@ -176,13 +176,13 @@ const SuccessActions = ({ type = "contact" }) => {
                 "
             >
                 <h3 className="text-xl font-bold text-green-400">
-                    Thank You for Choosing RAWFITNESS 💪
+                    Thank You for Choosing Hulk Fitness Studio 💪
                 </h3>
 
                 <p className="mt-3 text-slate-300">
                     {isMembership
-                        ? "Welcome to the RAWFITNESS family. We can't wait to help you achieve your fitness goals."
-                        : "We appreciate your interest in RAWFITNESS. Our team is excited to help you begin your fitness journey."}
+                        ? "Welcome to the Hulk Fitness Studio family. We can't wait to help you achieve your fitness goals."
+                        : "We appreciate your interest in Hulk Fitness Studio. Our team is excited to help you begin your fitness journey."}
                 </p>
             </div>
 

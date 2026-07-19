@@ -52,7 +52,7 @@ const images = [
     },
     {
         image: Gallery9,
-        title: "RAWFITNESS Community",
+        title: "Hulk Fitness Studio Community",
     },
 ];
 
@@ -91,7 +91,7 @@ const GalleryGrid = () => {
                     <h2 className="mt-6 text-4xl font-black text-white md:text-5xl">
                         Inside
                         <span className="block text-red-600">
-                            RAWFITNESS
+                            Hulk Fitness Studio
                         </span>
                     </h2>
 

@@ -1,15 +1,17 @@
 import { Link } from "react-router-dom";
+import logoImg from "../../assets/images/logo.svg";
 
 const Logo = () => {
     return (
         <Link
             to="/"
-            className="flex items-center select-none"
+            className="flex items-center select-none py-1"
         >
-            <h1 className="select-none text-[42px] font-black tracking-[-1px] leading-none">
-                <span className="text-white">RAW</span>
-                <span className="text-red-600">FITNESS</span>
-            </h1>
+            <img
+                src={logoImg}
+                alt="Hulk Fitness Studio Logo"
+                className="h-16 lg:h-[80px] w-auto object-contain transition-transform duration-300 hover:scale-105 premium-logo-filter"
+            />
         </Link>
     );
 };

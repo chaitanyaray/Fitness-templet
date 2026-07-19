@@ -47,8 +47,9 @@ const NavLinks = ({ mobile = false, closeMenu }) => {
                 const className = `
                     relative
                     group
-                   text-[16px]
-font-medium
+                    text-sm
+                    xl:text-base
+                    font-semibold
 tracking-wide
                     transition-all
                     duration-300
